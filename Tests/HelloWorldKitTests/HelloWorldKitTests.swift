@@ -3,10 +3,10 @@ import XCTest
 
 final class HelloWorldKitTests: XCTestCase {
     func testSayHello() {
-        XCTAssertEqual(HelloWorldKit.sayHello(), "Hello, World!")
+        XCTAssertEqual(HelloWorldKit.sayHello(), "sup")
     }
 
     func testGreet() {
-        XCTAssertEqual(HelloWorldKit.greet("Swift"), "Hello, Swift!")
+        XCTAssertEqual(HelloWorldKit.greet("Swift"), "sup, Swift")
     }
 }
